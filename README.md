@@ -502,9 +502,3 @@ Safety and ethics
 * Testers were invited personally and connected over a private Tailscale network; nothing was exposed to the public internet.
 * All bait data is fake. No real credentials or personal data are used.
 * Only scan and attack devices you own or have permission to test.
-
-
-Resume bullet
--------------
-
-Built and operated a Cowrie SSH honeypot on a Raspberry Pi 4 behind a segmented lab network; hardened the host with Nmap, removed default honeypot fingerprints, planted bait files, and used Tailscale to run a remote red team test. Analysed the logs to reconstruct the attacker's recon, credential looting and privilege escalation attempts, then fixed the weaknesses the tester found and locked the host's real SSH to key-only login.
